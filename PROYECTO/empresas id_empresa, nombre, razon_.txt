@@ -1,0 +1,30 @@
+empresas: id_empresa, nombre, razon_social, pais_sede, ciudad_sede, fecha_fundacion, fecha_cierre, estado, sitio_web, descripción, num_empleados
+
+desarrolladores: motor_principal, especilidad_genero, tamanño_estudio
+
+editores: alcance_distribuicion, modelo_distribuicion, tipo_editor
+
+
+
+productos: id_producto, nombre, tipo_producto, precio_base, descuento_porcentaje, moneda, fecha_lanzamiento, descripción, estado_disponibilidad, puntuacion_reseñas, total_reseñas, url_portada
+
+videojuegos: pegi, compatibilidad_mando, compatibilidad_steam_deck (consola propia de steam), requisitos_minimos, requisitos_recomendados, idiomas_disponibles
+
+hardwares: modelo, categoria_hardware (consola, visor vr, mando, accesorio, repuesto), especificaciones_técnicas (pantalla, procesador, batería, resolución, etc), peso, dimensiones, garantía, regiones_envio.
+
+
+
+inventarios: id_inventario, nombre_juego 
+(se guardan objetos que se dividen en cada juego, mostrandolo en el inventario de cada usuario)
+
+
+oobjetos: nombre, tipo_objeto (cromos, armas, ropas, fondos, emoticonos), descripcion, rareza, precio, etiquetas, volumen_ventas
+
+
+
+
+
+me falta: mercados, workshops, carteras, capturas, guias, logros,
+whislists, descuentos
+
+
